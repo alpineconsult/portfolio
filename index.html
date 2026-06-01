@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Alpine Consulting · 项目集</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: #0f0f1a;
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+.container { max-width: 800px; margin: 0 auto; padding: 40px 24px; }
+.header { text-align: center; margin-bottom: 48px; }
+.header h1 {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 8px;
+}
+.header h1 span { color: #e74c3c; }
+.header p { color: #888; font-size: 0.9rem; letter-spacing: 1px; }
+.projects { display: flex; flex-direction: column; gap: 24px; }
+.card {
+  background: #1a1a2e;
+  border-radius: 16px;
+  padding: 28px;
+  border: 1px solid #2a2a40;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.card:hover { transform: translateY(-2px); border-color: #e74c3c; }
+.card-top { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 12px; }
+.card-icon { font-size: 2.2rem; flex-shrink: 0; }
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 4px;
+}
+.card-desc { color: #999; font-size: 0.9rem; line-height: 1.6; }
+.card-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.tag {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  background: #2a2a40;
+  color: #aaa;
+}
+.tag.html { background: #e34c26; color: #fff; }
+.tag.js { background: #f7df1e; color: #000; }
+.tag.css { background: #264de4; color: #fff; }
+.tag.node { background: #339933; color: #fff; }
+.cta {
+  text-align: center;
+  margin-top: 48px;
+  padding: 20px;
+  background: #1a1a2e;
+  border-radius: 16px;
+  border: 1px solid #2a2a40;
+}
+.cta p { color: #888; font-size: 0.9rem; line-height: 1.8; }
+.cta strong { color: #e74c3c; }
+@media (max-width: 480px) {
+  .container { padding: 24px 16px; }
+  .header h1 { font-size: 1.5rem; }
+  .card { padding: 20px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1><span>✦</span> Alpine Consulting</h1>
+    <p>FULL-STACK · NODE.JS · REACT · PYTHON · DOCKER</p>
+  </div>
+
+  <div class="projects">
+    <div class="card">
+      <div class="card-top">
+        <div class="card-icon">🍽️</div>
+        <div>
+          <div class="card-title">今天吃什么</div>
+          <div class="card-desc">选择困难症终结者。一键随机选餐，支持按菜系筛选，解决每天「中午吃什么」的灵魂拷问。带轮播动画和彩蛋效果。</div>
+        </div>
+      </div>
+      <div class="card-tags">
+        <span class="tag html">HTML</span>
+        <span class="tag css">CSS</span>
+        <span class="tag js">JavaScript</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div class="card-icon">🎨</div>
+        <div>
+          <div class="card-title">中国传统色</div>
+          <div class="card-desc">100种传承千年的东方色谱。每一色都有诗意的名字和英文对照，支持搜索，点击一键复制色值。</div>
+        </div>
+      </div>
+      <div class="card-tags">
+        <span class="tag html">HTML</span>
+        <span class="tag css">CSS</span>
+        <span class="tag js">JavaScript</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div class="card-icon">📖</div>
+        <div>
+          <div class="card-title">每日成语 · Chengyu CLI</div>
+          <div class="card-desc">终端里的中华文化小百科。随机展示成语及释义、例句、历史故事。支持搜索、列表查看，Node.js CLI工具。</div>
+        </div>
+      </div>
+      <div class="card-tags">
+        <span class="tag node">Node.js</span>
+        <span class="tag js">CLI</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta">
+    <p>
+      🚀 兴趣驱动的全栈开发者 · 乐于探索新技术<br>
+      Node.js / Python / React / Docker / MongoDB / Redis<br>
+      💼 项目合作请联络 <strong>alpineconsult@163.com</strong>
+    </p>
+  </div>
+</div>
+</body>
+</html>
